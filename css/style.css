@@ -4,8 +4,14 @@
 :root {
     --white-color: #FFFFFF;
     --black-color: #000000;
-    --primary-font: "Nunito Sans";
-    --secondary-font: "Open Sans";
+    --light-grey_ful : #F7F7F7;
+    --light-grey_second: #E8E9ED;
+    --light-grey_second_2: #00000029;
+    --light-grey_middle: #A5A5A5;
+    --light-grey_middle_1: #95989A;
+    --grey : #707070;
+    --primary-font: "Open Sans";
+    --secondary-font: "Raleway";
 }
 /* e: variables */
 
@@ -14,9 +20,10 @@ body { font-family: var(--primary-font), sans-serif; font-size: 16px;}
 /* container */
 
 .container {
-    width: 1088px;
+    width: 1352px;
     margin: 0 auto;
 }
+
 
 /* e: container */
 
