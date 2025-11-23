@@ -1,31 +1,105 @@
+/* Global styles */
 * { box-sizing: border-box; }
-
-/* variables */
 :root {
+    --primary-color: #08A6E4;
+    --accent-color: #55DFB4;
     --white-color: #FFFFFF;
     --black-color: #000000;
-    --light-grey_ful : #F7F7F7;
-    --light-grey_second: #E8E9ED;
-    --light-grey_second_2: #00000029;
-    --light-grey_middle: #A5A5A5;
-    --light-grey_middle_1: #95989A;
-    --grey : #707070;
-    --primary-font: "Open Sans";
-    --secondary-font: "Raleway";
+    --blue-color: #08A6E4;
+    --gray-color: #A5A5A5;
+    --gray-color-light: #A5A5A5;
+    --secondary-color: #FF0000;
+    --primary-font: "Open Sans", sans-serif;
+    --secondary-font: "Raleway", sans-serif;
 }
-/* e: variables */
-
-body { font-family: var(--primary-font), sans-serif; font-size: 16px;}
-
-/* container */
-
+body {
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
 .container {
     width: 1352px;
     margin: 0 auto;
 }
 
+/* HEADER */
+header {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* the shadow line under header */
+    position: fixed;              /* header stays on top */
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
 
-/* e: container */
+header .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.logo {
+    font-weight: 700;
+    font-size: 24px;
+}
 
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
 
+nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    transition: color .3s;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background-image: url("../img/your-image.jpg"); /* FIX THIS PATH */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 100px; /* so hero is not hidden under fixed header */
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 800;
+    color: #fff;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.cta-button {
+    background: #3498db;
+    color: #fff;
+    padding: 15px 40px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 30px;
+    transition: background .3s;
+}
+
+.cta-button:hover {
+    background: #217dbb;
+}
